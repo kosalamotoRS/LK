@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Kosala Service Motors - Premium Car and Bike Services. Expert mechanics for all your automotive needs. Engine repair, oil changes, tuning, and more.">
+    <meta name="keywords"
+        content="Car Service, Bike Service, Mechanic, Kosala Service Motors, Engine Repair, Oil Change, Automotive Maintenance">
+    <title>Kosala Service Motors | Premium Automotive Care</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700;900&family=Noto+Sans+Sinhala:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- GSAP for Advanced Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <div id="intro-text" class="brand">
+                <span class="letter">K</span>
+                <span class="letter">O</span>
+                <span class="letter">S</span>
+                <span class="letter">A</span>
+                <span class="letter">L</span>
+                <span class="letter">A</span>
+            </div>
+            <div id="intro-sub" class="accent">SERVICE MOTORS</div>
+            <button id="start-btn" class="btn btn-secondary" style="margin-top: 2rem; opacity: 0;">ENTER
+                EXPERIENCE</button>
+        </div>
+    </div>
+
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="brand">KOSALA</span>
+                <span class="accent">SERVICE MOTORS | කෝසල මෝටර්ස්</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="https://wa.me/94769108694" class="btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Book Now
+                </a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="reveal-text">විශ්වසනීය සේවාව. <br><span class="highlight">Reliable Excellence.</span></h1>
+                <p class="fade-in">ඔබේ රථයට අවශ්‍ය උසස්ම සේවාව අනුරාධපුරයේ සිට. <br>Premium care for your Cars and
+                    Bikes, rooted in Anuradhapura excellence.</p>
+                <div class="hero-btns fade-in">
+                    <a href="#services" class="btn btn-primary">අපගේ සේවාවන් (Services)</a>
+                    <a href="#contact" class="btn btn-outline">අප අමතන්න (Contact)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5k+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Service Support</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Quality Gurantee</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-stack">
+                        <div class="main-img-placeholder">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="floating-badge">
+                            <span class="year">2026</span>
+                            <span class="text">Est. Quality</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">අපි කවුද (Who We Are)</h2>
+                    <p><strong>කෝසල සර්විස් මෝටර්ස් (Kosala Service Motors)</strong> වෙතින් ඔබේ රථයට අවශ්‍ය උසස්ම සේවාව
+                        ලබා දෙයි. <br>At Kosala Service Motors, we believe every vehicle deserves the best care. From
+                        high-performance bikes to luxury sedans, our team of expert mechanics in Anuradhapura ensures
+                        your ride is safe and smooth.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> මනා දැනුම ඇති කාර්මික ශිල්පියකුගේ අධීක්ෂණය යටතේ (Expert
+                            Mechanics)</li>
+                        <li><i class="fas fa-check-circle"></i> නියම අමතර කොටස් (Genuine Spare Parts)</li>
+                        <li><i class="fas fa-check-circle"></i> සාධාරණ මිල ගණන් (Transparent Pricing)</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-secondary">වැඩි විස්තර (Learn More)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">අපගේ සේවාවන් (Our Services)</h2>
+                <p>ඔබේ රථයේ සෑම ගැටලුවකටම විසඳුම්. (Solutions for every automotive challenge.)</p>
+            </div>
+
+            <div class="tabs">
+                <button class="tab-btn active" data-target="car-services">මෝටර් රථ (Cars)</button>
+                <button class="tab-btn" data-target="bike-services">මෝටර් බයිසිකල් (Bikes)</button>
+            </div>
+
+            <div class="services-grid active" id="car-services">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-car-battery"></i></div>
+                    <h3>Full Engine Service</h3>
+                    <p>Complete diagnostics, oil changes, and performance tuning for peak efficiency.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-oil-can"></i></div>
+                    <h3>Brake & Suspension</h3>
+                    <p>Ensuring your safety with precision brake adjustments and suspension repairs.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Electrical Diagnostics</h3>
+                    <p>Advanced computerized scanning to detect and fix complex electrical issues.</p>
+                </div>
+            </div>
+
+            <div class="services-grid" id="bike-services">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-motorcycle"></i></div>
+                    <h3>Performance Tuning</h3>
+                    <p>Get the most out of your engine with custom tuning and fueling adjustments.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-chain"></i></div>
+                    <h3>Chain & Sprocket</h3>
+                    <p>Professional cleaning, lubrication, and replacement for smooth power delivery.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fas fa-wrench"></i></div>
+                    <h3>Full Restoration</h3>
+                    <p>Bringing your vintage or damaged bike back to its factory glory.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="container">
+            <div class="why-us-content">
+                <h2 class="section-title text-center">ඇයි අපව තෝරාගන්නේ? (Why Choose Us?)</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-user-shield"></i>
+                        <h3>විශ්වාසනීය සේවාව</h3>
+                        <p>Trusted Professionals with years of expertise.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-clock"></i>
+                        <h3>කඩිනම් සේවාව</h3>
+                        <p>Quick Turnaround for most repairs.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-tags"></i>
+                        <h3>සාධාරණ මිල</h3>
+                        <p>Affordable Rates for premium service.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">අප හා සම්බන්ධ වන්න (Get In Touch)</h2>
+                    <p>ඔබේ රථයේ සේවාවන් ලබා ගැනීමට අදම අපව අමතන්න. <br>Ready to schedule a service or have a question?
+                        Contact us today.</p>
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>අපගේ ලිපිනය (Location)</h4>
+                                <p>KUBUKWEWA, PEMADUWA, ANURADHAPURA</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>දුරකථන අංකය (Call Us)</h4>
+                                <p>076 910 8694</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>ඊමේල් (Email Us)</h4>
+                                <p>info@kosalamotors.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="" disabled selected>සේවාව තෝරන්න (Select Service)</option>
+                                <option value="car">මෝටර් රථ (Car Service)</option>
+                                <option value="bike">මෝටර් බයිසිකල් (Bike Service)</option>
+                                <option value="other">වෙනත් (Other Inquiry)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="ඔබේ පණිවිඩය මෙහි ලියන්න (Your Message)" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">පණිවිඩය යවන්න (Send Message)</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 කෝසල සර්විස් මෝටර්ස් - අනුරාධපුර. All Rights Reserved. | Designed with Precision</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/94769108694" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="float-text">Book on WhatsApp</span>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
